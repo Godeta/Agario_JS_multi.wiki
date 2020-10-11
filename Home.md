@@ -4,7 +4,7 @@ Welcome to the Agario_JS_multi wiki!
 
 * Possibilité de manger les autres joueurs (chaque joueur est un blob -> peut manger, rétréci avec le temps, se diviser...)
 * Génération des orbes depuis le serveur (évènement de création et de disparissions en commun ?)
-* affichage des joueurs les plus gros, chaque joueur choisi son nom avant d'entrer dans la partie
+* affichage des joueurs les plus gros, chaque joueur choisi son nom avant d'entrer dans la partie -> **12/10/2020 Réalisé !!! (GUI dégueu)**
 * socket js différentes room
 * mode paul, si on appuie sur p le client voit des paul partout (boolean activable depuis le serveur ?)
 * choix du skin en plus du nom (titouan, Arnaud, Paul...)
